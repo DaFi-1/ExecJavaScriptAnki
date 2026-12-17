@@ -2,7 +2,7 @@
 
 Contrato para gerar cards HTML/JavaScript dinâmicos e interativos no **Anki** (compatível com **Anki Desktop** e **AnkiDroid/AnkiMobile**, evitando re-sorteio ao virar para o verso e evitando o erro *"O primeiro campo está vazio"*).
 
----
+--- 
 
 ## 1. Templates do Tipo de Nota no Anki
 
